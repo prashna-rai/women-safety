@@ -1,5 +1,14 @@
 import { Link } from '@inertiajs/react';
-import { BookOpen, FolderGit2, LayoutGrid } from 'lucide-react';
+import {
+    LayoutGrid,
+    MapPinned,
+    PhoneCall,
+    Shield,
+    ShieldAlert,
+    Users,
+    FileWarning,
+    ClipboardList,
+} from 'lucide-react';
 import AppLogo from '@/components/app-logo';
 import { NavFooter } from '@/components/nav-footer';
 import { NavMain } from '@/components/nav-main';
@@ -22,18 +31,56 @@ const mainNavItems: NavItem[] = [
         href: dashboard(),
         icon: LayoutGrid,
     },
+    {
+        title: 'SOS Alert',
+        href: '/sos',
+        icon: ShieldAlert,
+    },
+    {
+        title: 'Safety Map',
+        href: '/map',
+        icon: MapPinned,
+    },
+    {
+        title: 'Trusted Contacts',
+        href: '/contacts',
+        icon: Users,
+    },
+    {
+        title: 'Safety Reports',
+        href: '/reports',
+        icon: FileWarning,
+    },
+    {
+        title: 'Safety Info',
+        href: '/safety',
+        icon: PhoneCall,
+    },
+];
+
+const adminNavItems: NavItem[] = [
+    {
+        title: 'Admin Overview',
+        href: '/admin',
+        icon: Shield,
+    },
+    {
+        title: 'Manage Reports',
+        href: '/admin/reports',
+        icon: ClipboardList,
+    },
+    {
+        title: 'Manage Users',
+        href: '/admin/users',
+        icon: Users,
+    },
 ];
 
 const footerNavItems: NavItem[] = [
     {
-        title: 'Repository',
-        href: 'https://github.com/laravel/react-starter-kit',
-        icon: FolderGit2,
-    },
-    {
-        title: 'Documentation',
-        href: 'https://laravel.com/docs/starter-kits#react',
-        icon: BookOpen,
+        title: 'Women Helpline 1145',
+        href: 'tel:1145',
+        icon: PhoneCall,
     },
 ];
 
@@ -53,7 +100,8 @@ export function AppSidebar() {
             </SidebarHeader>
 
             <SidebarContent>
-                <NavMain items={mainNavItems} />
+                <NavMain items={mainNavItems} label="Safety" />
+                <NavMain items={adminNavItems} label="Admin" />
             </SidebarContent>
 
             <SidebarFooter>
