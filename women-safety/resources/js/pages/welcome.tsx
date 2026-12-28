@@ -111,6 +111,10 @@ export default function Welcome() {
                                     </>
                                 )}
                             </div>
+                            <p className="text-sm text-muted-foreground">
+                                You can also install Women Safety on your phone
+                                home screen and open it like a mobile app.
+                            </p>
                         </div>
 
                         <div className="rounded-3xl border bg-card p-6 shadow-sm">

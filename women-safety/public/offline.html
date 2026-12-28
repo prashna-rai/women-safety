@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, viewport-fit=cover"
+        />
+        <meta name="theme-color" content="#be123c" />
+        <title>Offline · Women Safety</title>
+        <style>
+            :root {
+                color-scheme: light dark;
+            }
+
+            body {
+                margin: 0;
+                min-height: 100vh;
+                display: grid;
+                place-items: center;
+                padding: 24px;
+                font-family: ui-sans-serif, system-ui, sans-serif;
+                background: #fff7f8;
+                color: #3f1d24;
+            }
+
+            main {
+                max-width: 28rem;
+                text-align: center;
+            }
+
+            .mark {
+                width: 64px;
+                height: 64px;
+                margin: 0 auto 16px;
+                border-radius: 18px;
+                background: #be123c;
+                color: white;
+                display: grid;
+                place-items: center;
+                font-weight: 700;
+            }
+
+            h1 {
+                margin: 0 0 8px;
+                font-size: 1.4rem;
+            }
+
+            p {
+                margin: 0 0 20px;
+                line-height: 1.5;
+                color: #6b4a52;
+            }
+
+            a,
+            button {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                min-height: 44px;
+                padding: 0 16px;
+                border: 0;
+                border-radius: 10px;
+                background: #be123c;
+                color: white;
+                font: inherit;
+                text-decoration: none;
+                cursor: pointer;
+            }
+
+            @media (prefers-color-scheme: dark) {
+                body {
+                    background: #2a171b;
+                    color: #f8eef0;
+                }
+
+                p {
+                    color: #d7c0c6;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <main>
+            <div class="mark">SOS</div>
+            <h1>You are offline</h1>
+            <p>
+                Women Safety needs a connection for live alerts and maps. If you
+                are in danger, call your local emergency number or the women
+                helpline 1145.
+            </p>
+            <p>
+                <a href="tel:1145">Call 1145</a>
+            </p>
+            <p>
+                <button type="button" onclick="location.reload()">
+                    Try again
+                </button>
+            </p>
+        </main>
+    </body>
+</html>

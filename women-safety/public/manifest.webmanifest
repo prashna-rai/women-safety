@@ -1,0 +1,58 @@
+{
+    "id": "/",
+    "name": "Women Safety",
+    "short_name": "Women Safety",
+    "description": "SOS alerts, GPS sharing, trusted contacts, and safety maps.",
+    "start_url": "/?source=pwa",
+    "scope": "/",
+    "display": "standalone",
+    "display_override": ["standalone", "minimal-ui"],
+    "orientation": "portrait-primary",
+    "background_color": "#fff7f8",
+    "theme_color": "#be123c",
+    "lang": "en",
+    "dir": "ltr",
+    "categories": ["lifestyle", "utilities"],
+    "icons": [
+        {
+            "src": "/icons/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icons/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icons/maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "/icons/maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ],
+    "shortcuts": [
+        {
+            "name": "Send SOS",
+            "short_name": "SOS",
+            "description": "Open the emergency SOS screen",
+            "url": "/sos",
+            "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+        },
+        {
+            "name": "Safety Map",
+            "short_name": "Map",
+            "description": "View nearby reported risk zones",
+            "url": "/map",
+            "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+        }
+    ]
+}
