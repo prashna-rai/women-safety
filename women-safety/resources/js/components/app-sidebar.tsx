@@ -10,6 +10,7 @@ import {
     ClipboardList,
 } from 'lucide-react';
 import AppLogo from '@/components/app-logo';
+import { InstallAppNavButton } from '@/components/install-app-nav-button';
 import { NavFooter } from '@/components/nav-footer';
 import { NavMain } from '@/components/nav-main';
 import { NavUser } from '@/components/nav-user';
@@ -105,7 +106,10 @@ export function AppSidebar() {
             </SidebarContent>
 
             <SidebarFooter>
-                <NavFooter items={footerNavItems} className="mt-auto" />
+                <div className="mt-auto">
+                    <InstallAppNavButton />
+                    <NavFooter items={footerNavItems} />
+                </div>
                 <NavUser />
             </SidebarFooter>
         </Sidebar>
